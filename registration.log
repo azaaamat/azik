@@ -1,0 +1,188 @@
+2026-12-21 20:01:15,410 - ERROR - Ошибка при регистрации: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709766eef]
+	(No symbol) [0x7ff7097776d7]
+	(No symbol) [0x7ff7097a0d56]
+	(No symbol) [0x7ff7097a567f]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:01:15,411 - ERROR - Регистрация не удалась!
+2026-12-21 20:01:20,572 - INFO - Браузер закрыт.
+2026-12-21 20:03:51,728 - ERROR - Ошибка при регистрации: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709fcacd1]
+	(No symbol) [0x7ff709fcaf2c]
+	(No symbol) [0x7ff709ff7017]
+	(No symbol) [0x7ff7097a5941]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:03:51,728 - ERROR - Регистрация не удалась!
+2026-12-21 20:03:57,014 - INFO - Браузер закрыт.
+2026-12-21 20:07:57,343 - ERROR - Ошибка при регистрации: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709766eef]
+	(No symbol) [0x7ff7097776d7]
+	(No symbol) [0x7ff7097a0d56]
+	(No symbol) [0x7ff7097a567f]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:07:57,344 - ERROR - Регистрация не удалась!
+2026-12-21 20:08:02,482 - INFO - Браузер закрыт.
+2026-12-21 20:08:26,211 - ERROR - Ошибка при регистрации: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=159.0.8154.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709766eef]
+	(No symbol) [0x7ff7097776d7]
+	(No symbol) [0x7ff7097a0d56]
+	(No symbol) [0x7ff7097a567f]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:08:26,211 - ERROR - Регистрация не удалась!
+2026-12-21 20:08:31,373 - INFO - Браузер закрыт.
+2026-12-21 20:08:55,254 - ERROR - Ошибка при регистрации: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.112)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709761342]
+	(No symbol) [0x7ff7097a0d06]
+	(No symbol) [0x7ff7097a567f]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:08:55,254 - ERROR - Регистрация не удалась!
+2026-12-21 20:09:00,414 - INFO - Браузер закрыт.
+2026-12-21 20:09:22,502 - ERROR - Ошибка при регистрации: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709fcacd1]
+	(No symbol) [0x7ff709fcaf2c]
+	(No symbol) [0x7ff709ff7017]
+	(No symbol) [0x7ff7097a5941]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:09:22,503 - ERROR - Регистрация не удалась!
+2026-12-21 20:09:27,812 - INFO - Браузер закрыт.
+2026-12-21 20:11:53,495 - INFO - Браузер закрыт.
+2026-12-21 20:11:56,768 - ERROR - Ошибка при регистрации: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff7099de485]
+	(No symbol) [0x7ff7098dde40]
+	(No symbol) [0x7ff70977156d]
+	(No symbol) [0x7ff709fcacd1]
+	(No symbol) [0x7ff709fcaf2c]
+	(No symbol) [0x7ff709ff7017]
+	(No symbol) [0x7ff7097a5941]
+	(No symbol) [0x7ff70978a7eb]
+	(No symbol) [0x7ff70978bb33]
+	(No symbol) [0x7ff709ea6a3f]
+	(No symbol) [0x7ff709ec72f7]
+	(No symbol) [0x7ff709ebb288]
+	(No symbol) [0x7ff709b03a2e]
+	(No symbol) [0x7ff7098ee1a3]
+	(No symbol) [0x7ff7098e8bd4]
+	(No symbol) [0x7ff7098e8d5e]
+	(No symbol) [0x7ff7098d0eec]
+	(No symbol) [0x7fff170ddda7]
+	(No symbol) [0x7fff189d9c6c]
+
+2026-12-21 20:11:56,768 - ERROR - Регистрация не удалась!
+2026-12-21 20:12:02,065 - INFO - Браузер закрыт.
+2026-12-21 20:12:41,888 - INFO - Браузер закрыт.
+2026-12-21 20:12:59,404 - INFO - Браузер закрыт.
+2026-12-21 20:17:50,166 - INFO - Браузер закрыт.
+2026-12-21 20:24:58,381 - INFO - Браузер закрыт.
+2026-12-21 20:25:53,315 - INFO - Браузер закрыт.
